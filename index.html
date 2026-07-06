@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Module-4 task</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header{
+            display: flex;
+            align-items: center;
+            background-color: antiquewhite;
+            padding: 7px 20px;
+            position: sticky;
+        }
+        .logo{
+            height: 70px;
+        }
+        nav{
+            flex: 1;
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+    ul{
+        display: flex;
+        list-style: none;
+        padding: 10px;
+        justify-content: end;
+        gap: 30px;
+        font-size: 1.5rem;
+        text-decoration: underline;
+        transition: all 0.5s ease;
+       
+    }
+    ul li:hover{
+        background-color: rgb(220, 182, 255);
+        padding: 10px;
+        border-radius: 10px;
+        justify-content: center;
+        align-items: center;
+        transition: all 0.5s ease;
+        transform: scale(1.1);
+    }
+    .box{
+         background-color: blue;
+    } 
+
+
+    .card-container{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 70px;
+}
+    .card{
+        padding: 10px 20px;
+        height: 500px;
+        width: 300px;
+        background-color: rgb(215, 244, 218);
+        border-radius: 5px;
+        border: 1px solid black;
+    }
+    #card{
+        background-color: rgb(48, 51, 63);
+        color: white;
+        border: 1px solid rgb(19, 216, 42);
+    }
+    span{
+        font-size: 2rem;
+       
+    }
+    p{
+        margin-top: 5px;
+        font-size: 0.8rem;
+    }
+    .ptag{
+        margin-top: 10px;
+        font-size: 14px;
+    }
+    button{
+        margin-top: 10px;
+        height: 30px;
+        width: 250px;
+        border-radius: 12px;
+        font-size: 14px;
+        border: 1px solid gray;
+    }
+    button:hover{
+        background-color: rgba(229, 229, 240, 0.558);
+    }
+    #card button{
+        background-color: rgb(197, 235, 241);
+    }
+    #card button:hover{
+        background-color: rgb(114, 235, 105);
+    }
+    .text p{
+        margin-top: 15px;
+        font-size: 1rem;
+        
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+                <img class="logo" src="islamic.png" alt="logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Pricing</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="card-container">
+            <div class="card">
+                <h2>Free</h2>
+                $ <span>0</span>
+                <p>See what AI can do</p>
+                <button>Your current plan</button>
+
+                <div class="text">
+                 <p>Core model<p>
+                <p>Limited messages and uploads</p>
+                <p>Limited messages and uploads</p>
+                <p>Limited memory</p>
+                </div>
+            </div>
+            <div class="card">
+                <h2>Go</h2>
+                $ <span>10</span>
+                <p>Keep chatting with expanded access</p>
+                <button>Upgrade to Go</button>
+                <div class="text">
+                 <p>Core model<p>
+                <p>Limited messages and uploads</p>
+                <p>Limited messages and uploads</p>
+                <p>Limited memory</p>
+                </div>
+            </div>
+            <div class="card" id="card">
+                <h2>Plus</h2>
+                $ <span>20</span>
+                <p>Unlock the full experience</p>
+                <button>Upgrade to plus</button>
+                <div class="text">
+                 <p>Core model<p>
+                <p>Limited messages and uploads</p>
+                <p>Limited messages and uploads</p>
+                <p>Limited memory</p>
+                </div>
+            </div>
+            <div class="card">
+                <h2>Pro</h2>   
+                $ <span>115</span>
+                <p>Maximize your productivity</p>
+                <button>Upgrade to pro</button>
+                
+                <p class="ptag">Everything in Plus and:</p>
+                
+                <div class="text">
+                 <p>Core model<p>
+                <p>Limited messages and uploads</p>
+                <p>Limited messages and uploads</p>
+                <p>Limited memory</p>
+                </div>
+
+            </div>
+            
+        </section>
+        
+    </main>
+    <footer>
+        
+    </footer>
+</body>
+</html>
